@@ -1,0 +1,1501 @@
+description,department,impact,priority,sla_breach
+Leave balance mismatch please check,HR,High,Medium,1
+Budget report access request please check,Finance,Medium,Low,0
+Payroll not processed for employees as soon as possible,HR,High,High,1
+Intermittent network connectivity issues needs investigation,IT,Low,Medium,1
+Leave balance mismatch needs investigation,HR,Medium,Low,0
+Invoice approval pending,Finance,Medium,Medium,0
+Finance data clarification,Finance,Low,Low,0
+Intermittent network connectivity issues please check,IT,Low,Low,0
+Offer letter errors for multiple candidates needs investigation,HR,High,High,1
+Employee ID generation request please check,HR,Medium,Low,0
+Email server down for entire organization user reported issue,IT,High,High,1
+Payroll not processed for employees please check,HR,Medium,Medium,1
+Intermittent network connectivity issues needs investigation,IT,Medium,Medium,0
+Application performance degradation,IT,High,Medium,0
+Finance data clarification needs investigation,Finance,Low,Low,0
+Leave balance mismatch please check,HR,Low,Medium,0
+VPN not working for multiple users needs investigation,IT,High,Medium,1
+Application performance degradation user reported issue,IT,Low,Medium,1
+Budget report access request,Finance,Low,Low,0
+Finance data clarification as soon as possible,Finance,Low,Low,0
+Finance data clarification user reported issue,Finance,Medium,Low,0
+Password reset request please check,IT,Low,Low,0
+Budget report access request,Finance,Medium,Low,0
+Invoice approval pending user reported issue,Finance,High,Medium,0
+SAP production system not accessible needs investigation,IT,Low,Low,0
+Expense reimbursement delayed please check,Finance,Medium,Medium,1
+Employee ID generation request please check,HR,Medium,Low,0
+Employee ID generation request needs investigation,HR,Medium,Medium,1
+Network outage impacting multiple teams needs investigation,IT,High,High,1
+Laptop not starting for single user user reported issue,IT,Medium,Low,0
+Finance data clarification,Finance,Low,Medium,0
+Leave balance mismatch user reported issue,HR,High,Medium,1
+Invoice approval pending as soon as possible,Finance,Medium,Medium,0
+VPN not working for multiple users as soon as possible,IT,Medium,Low,0
+Attendance system delay needs investigation,HR,High,Medium,0
+Offer letter errors for multiple candidates needs investigation,HR,High,High,1
+Budget report access request,Finance,High,High,1
+GST calculation incorrect for filings as soon as possible,Finance,High,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,1
+HR policy clarification user reported issue,HR,Low,Low,0
+Laptop not starting for single user as soon as possible,IT,Low,Low,0
+Intermittent network connectivity issues,IT,Medium,Medium,1
+GST calculation incorrect for filings,Finance,High,High,1
+Intermittent network connectivity issues,IT,High,Medium,1
+HR policy clarification,HR,Medium,Low,0
+Attendance system delay,HR,Medium,Medium,1
+Attendance system delay,HR,High,Medium,0
+Vendor payment failed for multiple invoices,Finance,High,Medium,1
+Invoice approval pending,Finance,Low,Medium,0
+Expense reimbursement delayed needs investigation,Finance,Low,Medium,0
+Password reset request user reported issue,IT,Medium,Low,0
+Employee ID generation request,HR,Low,Low,0
+Invoice approval pending please check,Finance,Low,Medium,1
+Application performance degradation please check,IT,Low,Medium,0
+Payroll not processed for employees as soon as possible,HR,High,High,1
+Software installation request,IT,Medium,Low,0
+Offer letter errors for multiple candidates as soon as possible,HR,Medium,Medium,1
+Attendance system delay please check,HR,Low,Medium,0
+Application performance degradation,IT,Medium,Low,0
+Invoice approval pending needs investigation,Finance,High,Medium,1
+Vendor payment failed for multiple invoices as soon as possible,Finance,Medium,Medium,0
+HR policy clarification,HR,Medium,Low,0
+Offer letter errors for multiple candidates needs investigation,HR,Low,Medium,1
+Software installation request please check,IT,Low,Low,0
+Laptop not starting for single user,IT,Low,Low,0
+Offer letter errors for multiple candidates needs investigation,HR,High,High,1
+Leave balance mismatch needs investigation,HR,High,Medium,0
+Attendance system delay needs investigation,HR,Medium,Medium,1
+Employee ID generation request,HR,Low,Low,0
+Budget report access request needs investigation,Finance,Low,Low,0
+Application performance degradation,IT,High,Medium,0
+Attendance system delay,HR,Medium,Medium,1
+Vendor payment failed for multiple invoices user reported issue,Finance,High,Medium,0
+VPN not working for multiple users user reported issue,IT,Medium,Medium,1
+Laptop not starting for single user,IT,Low,Low,0
+Invoice approval pending needs investigation,Finance,High,Medium,1
+Attendance system delay please check,HR,High,Medium,0
+Attendance system delay,HR,Low,Medium,1
+Laptop not starting for single user as soon as possible,IT,Medium,Low,0
+Finance data clarification as soon as possible,Finance,Medium,Medium,0
+Laptop not starting for single user needs investigation,IT,Medium,Low,0
+Invoice approval pending user reported issue,Finance,Low,Medium,0
+SAP production system not accessible please check,IT,High,High,1
+Invoice approval pending please check,Finance,Medium,Medium,1
+Finance data clarification,Finance,Medium,Low,0
+Attendance system delay needs investigation,HR,Medium,Medium,1
+Attendance system delay user reported issue,HR,Low,Medium,1
+Leave balance mismatch please check,HR,Medium,Medium,1
+Invoice approval pending,Finance,Low,Medium,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Intermittent network connectivity issues user reported issue,IT,High,Medium,1
+Network outage impacting multiple teams,IT,High,Medium,0
+HR policy clarification user reported issue,HR,Low,Low,0
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Intermittent network connectivity issues please check,IT,Low,Medium,0
+Finance data clarification please check,Finance,Low,Low,0
+Attendance system delay,HR,Low,Medium,0
+VPN not working for multiple users please check,IT,High,Medium,0
+Employee ID generation request user reported issue,HR,Medium,Low,0
+Attendance system delay,HR,Low,Medium,1
+VPN not working for multiple users as soon as possible,IT,Medium,Low,0
+Offer letter errors for multiple candidates,HR,High,High,1
+Employee ID generation request please check,HR,Medium,Low,0
+Payroll not processed for employees needs investigation,HR,Low,Low,0
+Offer letter errors for multiple candidates user reported issue,HR,Low,Medium,1
+Employee ID generation request please check,HR,Medium,Low,0
+Application performance degradation user reported issue,IT,Low,Medium,0
+Attendance system delay as soon as possible,HR,Medium,Medium,1
+Attendance system delay user reported issue,HR,Low,Low,0
+Application performance degradation user reported issue,IT,Low,Medium,1
+Password reset request,IT,Low,Low,0
+VPN not working for multiple users as soon as possible,IT,Medium,Medium,1
+Expense reimbursement delayed,Finance,Low,Medium,1
+VPN not working for multiple users user reported issue,IT,Medium,Medium,0
+Laptop not starting for single user please check,IT,Low,Medium,1
+HR policy clarification,HR,Low,Medium,1
+Email server down for entire organization user reported issue,IT,High,High,1
+VPN not working for multiple users please check,IT,Low,Medium,0
+Application performance degradation,IT,High,Medium,0
+Budget report access request,Finance,Medium,Low,0
+Payroll not processed for employees,HR,High,High,1
+Leave balance mismatch,HR,High,Medium,0
+HR policy clarification user reported issue,HR,Low,Low,0
+Budget report access request,Finance,Medium,Low,0
+Employee ID generation request,HR,Low,Medium,1
+Employee ID generation request,HR,Medium,Low,0
+Laptop not starting for single user as soon as possible,IT,Medium,Low,0
+HR policy clarification please check,HR,Low,Low,0
+SAP production system not accessible,IT,Medium,Medium,1
+Invoice approval pending as soon as possible,Finance,High,Medium,1
+HR policy clarification as soon as possible,HR,Medium,Low,0
+Finance data clarification,Finance,Medium,Low,0
+VPN not working for multiple users,IT,Low,Medium,1
+Expense reimbursement delayed please check,Finance,Medium,Medium,1
+Application performance degradation as soon as possible,IT,Medium,Low,0
+Invoice approval pending as soon as possible,Finance,Medium,Medium,0
+Network outage impacting multiple teams please check,IT,High,High,1
+Intermittent network connectivity issues,IT,High,Medium,0
+Finance data clarification user reported issue,Finance,Medium,Low,0
+Attendance system delay user reported issue,HR,Low,Low,0
+Leave balance mismatch,HR,Medium,Medium,0
+Offer letter errors for multiple candidates please check,HR,High,High,1
+Software installation request,IT,Low,Low,0
+HR policy clarification as soon as possible,HR,Medium,Low,0
+Application performance degradation needs investigation,IT,Medium,Medium,1
+Password reset request needs investigation,IT,Medium,Low,0
+Leave balance mismatch needs investigation,HR,Medium,Medium,0
+Finance data clarification please check,Finance,Medium,Low,0
+Application performance degradation needs investigation,IT,Medium,Medium,1
+Finance data clarification needs investigation,Finance,Medium,Medium,0
+Email server down for entire organization,IT,High,High,1
+VPN not working for multiple users as soon as possible,IT,High,Medium,0
+Attendance system delay as soon as possible,HR,Low,Medium,0
+Application performance degradation needs investigation,IT,Medium,Medium,1
+Invoice approval pending,Finance,High,Medium,0
+Intermittent network connectivity issues needs investigation,IT,Low,Medium,1
+Employee ID generation request user reported issue,HR,Medium,Low,0
+VPN not working for multiple users as soon as possible,IT,Medium,Medium,1
+Laptop not starting for single user user reported issue,IT,Low,Low,0
+Expense reimbursement delayed user reported issue,Finance,Medium,Medium,0
+Budget report access request user reported issue,Finance,High,High,1
+Leave balance mismatch user reported issue,HR,Medium,Medium,0
+Expense reimbursement delayed as soon as possible,Finance,Medium,Medium,0
+VPN not working for multiple users,IT,Low,Medium,1
+Intermittent network connectivity issues please check,IT,High,High,1
+Intermittent network connectivity issues needs investigation,IT,Low,Medium,0
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Laptop not starting for single user as soon as possible,IT,High,High,1
+Software installation request user reported issue,IT,Low,Medium,1
+Expense reimbursement delayed please check,Finance,Low,Low,0
+Password reset request please check,IT,Low,Low,0
+Password reset request please check,IT,High,Medium,1
+VPN not working for multiple users as soon as possible,IT,Low,Medium,1
+Employee ID generation request user reported issue,HR,Medium,Low,0
+Expense reimbursement delayed user reported issue,Finance,High,Medium,1
+Password reset request,IT,Medium,Low,0
+SAP production system not accessible,IT,Low,Low,0
+Attendance system delay,HR,Low,Medium,1
+Budget report access request,Finance,Low,Low,0
+Application performance degradation needs investigation,IT,Medium,Medium,0
+Employee ID generation request user reported issue,HR,Low,Low,0
+Invoice approval pending,Finance,High,High,1
+Employee ID generation request,HR,Low,Low,0
+GST calculation incorrect for filings please check,Finance,High,High,1
+Password reset request please check,IT,Low,Low,0
+Payroll not processed for employees please check,HR,High,High,1
+Budget report access request,Finance,Medium,Low,0
+Payroll not processed for employees user reported issue,HR,High,Medium,0
+Invoice approval pending,Finance,Medium,Medium,0
+Network outage impacting multiple teams user reported issue,IT,Low,Medium,0
+Laptop not starting for single user as soon as possible,IT,Medium,Medium,1
+Leave balance mismatch please check,HR,Low,Medium,1
+Employee ID generation request,HR,Medium,Low,0
+Employee ID generation request needs investigation,HR,Medium,Low,0
+Application performance degradation as soon as possible,IT,High,Medium,1
+Leave balance mismatch,HR,High,Medium,1
+Attendance system delay as soon as possible,HR,High,Medium,0
+Invoice approval pending user reported issue,Finance,Medium,Medium,1
+Employee ID generation request,HR,High,Medium,1
+HR policy clarification needs investigation,HR,Medium,Low,0
+Invoice approval pending,Finance,Medium,Medium,0
+VPN not working for multiple users please check,IT,High,Medium,0
+Invoice approval pending user reported issue,Finance,High,Medium,1
+Budget report access request,Finance,Medium,Low,0
+Employee ID generation request please check,HR,High,High,1
+Offer letter errors for multiple candidates please check,HR,Medium,Medium,1
+Attendance system delay user reported issue,HR,Low,Medium,0
+Attendance system delay as soon as possible,HR,Medium,Medium,1
+Application performance degradation,IT,High,Medium,1
+VPN not working for multiple users as soon as possible,IT,Low,Medium,0
+Invoice approval pending needs investigation,Finance,High,Medium,1
+Application performance degradation,IT,Medium,Medium,1
+Laptop not starting for single user,IT,Medium,Low,0
+HR policy clarification,HR,Medium,Low,0
+VPN not working for multiple users please check,IT,High,High,1
+Expense reimbursement delayed,Finance,High,Medium,0
+Invoice approval pending please check,Finance,Medium,Medium,0
+Network outage impacting multiple teams user reported issue,IT,High,High,1
+Application performance degradation,IT,Medium,Medium,1
+Attendance system delay needs investigation,HR,Low,Medium,1
+Password reset request,IT,Low,Low,0
+Attendance system delay as soon as possible,HR,Medium,Medium,0
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Software installation request as soon as possible,IT,Low,Low,0
+Employee ID generation request please check,HR,Low,Low,0
+SAP production system not accessible user reported issue,IT,High,High,1
+Email server down for entire organization,IT,High,High,1
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Budget report access request user reported issue,Finance,Low,Low,0
+Password reset request,IT,Low,Low,0
+Offer letter errors for multiple candidates,HR,High,High,1
+Expense reimbursement delayed,Finance,High,Medium,0
+HR policy clarification please check,HR,Medium,Medium,0
+Finance data clarification needs investigation,Finance,Low,Low,0
+Attendance system delay please check,HR,Low,Medium,1
+Expense reimbursement delayed user reported issue,Finance,Low,Medium,0
+VPN not working for multiple users please check,IT,High,Medium,0
+Leave balance mismatch,HR,High,Medium,1
+SAP production system not accessible,IT,Low,Medium,1
+Application performance degradation,IT,High,Medium,0
+Application performance degradation please check,IT,Medium,Low,0
+Vendor payment failed for multiple invoices user reported issue,Finance,High,High,1
+Attendance system delay,HR,Medium,Medium,1
+Payroll not processed for employees,HR,Low,Medium,1
+Payroll not processed for employees as soon as possible,HR,High,High,1
+Software installation request,IT,Low,Low,0
+Expense reimbursement delayed please check,Finance,Medium,Medium,0
+HR policy clarification needs investigation,HR,Medium,Medium,1
+GST calculation incorrect for filings,Finance,High,High,1
+Attendance system delay,HR,Low,Medium,0
+Password reset request,IT,Low,Low,0
+Expense reimbursement delayed please check,Finance,Medium,Medium,0
+Expense reimbursement delayed user reported issue,Finance,Low,Medium,1
+Budget report access request,Finance,Low,Low,0
+HR policy clarification,HR,Medium,Low,0
+VPN not working for multiple users,IT,Medium,Medium,1
+Laptop not starting for single user needs investigation,IT,Low,Low,0
+Finance data clarification,Finance,Low,Medium,0
+Application performance degradation user reported issue,IT,High,Medium,1
+Finance data clarification,Finance,Low,Low,0
+Network outage impacting multiple teams,IT,High,Medium,1
+HR policy clarification,HR,Low,Low,0
+Email server down for entire organization as soon as possible,IT,High,High,1
+Network outage impacting multiple teams please check,IT,High,High,1
+Employee ID generation request needs investigation,HR,High,Medium,1
+HR policy clarification,HR,High,Medium,0
+HR policy clarification needs investigation,HR,High,Medium,1
+Password reset request user reported issue,IT,Low,Low,0
+Network outage impacting multiple teams needs investigation,IT,High,High,1
+Expense reimbursement delayed user reported issue,Finance,High,Medium,1
+Application performance degradation needs investigation,IT,High,Medium,1
+Software installation request needs investigation,IT,Low,Low,0
+Attendance system delay,HR,Low,Medium,1
+Intermittent network connectivity issues please check,IT,Medium,Low,0
+Budget report access request please check,Finance,Medium,Low,0
+VPN not working for multiple users user reported issue,IT,High,High,1
+Software installation request user reported issue,IT,Low,Low,0
+Offer letter errors for multiple candidates,HR,High,High,1
+Invoice approval pending needs investigation,Finance,Low,Medium,1
+Software installation request,IT,Low,Low,0
+Laptop not starting for single user,IT,Low,Low,0
+Payroll not processed for employees user reported issue,HR,Low,Medium,1
+HR policy clarification please check,HR,Low,Low,0
+Leave balance mismatch as soon as possible,HR,High,Medium,1
+Intermittent network connectivity issues user reported issue,IT,Medium,Medium,1
+Finance data clarification,Finance,Medium,Low,0
+Software installation request,IT,Medium,Low,0
+Leave balance mismatch please check,HR,High,Medium,1
+Application performance degradation please check,IT,High,High,1
+Expense reimbursement delayed please check,Finance,Medium,Low,0
+Attendance system delay as soon as possible,HR,High,Medium,0
+Payroll not processed for employees,HR,High,High,1
+Network outage impacting multiple teams as soon as possible,IT,Low,Medium,0
+Leave balance mismatch,HR,Medium,Medium,0
+VPN not working for multiple users,IT,Medium,Medium,0
+Employee ID generation request as soon as possible,HR,Medium,Low,0
+GST calculation incorrect for filings please check,Finance,High,High,1
+Attendance system delay as soon as possible,HR,High,Medium,1
+Application performance degradation as soon as possible,IT,High,Medium,1
+Invoice approval pending as soon as possible,Finance,Low,Medium,1
+Software installation request as soon as possible,IT,Medium,Low,0
+HR policy clarification,HR,Low,Low,0
+Expense reimbursement delayed as soon as possible,Finance,Medium,Low,0
+Vendor payment failed for multiple invoices as soon as possible,Finance,High,High,1
+HR policy clarification,HR,Medium,Low,0
+Invoice approval pending user reported issue,Finance,Low,Low,0
+Employee ID generation request,HR,Medium,Low,0
+Employee ID generation request as soon as possible,HR,High,High,1
+Attendance system delay,HR,Low,Medium,0
+Intermittent network connectivity issues please check,IT,Medium,Low,0
+HR policy clarification needs investigation,HR,Low,Low,0
+HR policy clarification needs investigation,HR,Low,Low,0
+Invoice approval pending,Finance,High,Medium,0
+Budget report access request please check,Finance,Medium,Low,0
+Attendance system delay user reported issue,HR,Low,Low,0
+Payroll not processed for employees user reported issue,HR,High,High,1
+Password reset request user reported issue,IT,Low,Low,0
+Laptop not starting for single user needs investigation,IT,Low,Low,0
+Vendor payment failed for multiple invoices as soon as possible,Finance,High,High,1
+Invoice approval pending user reported issue,Finance,High,Medium,1
+Finance data clarification as soon as possible,Finance,Low,Low,0
+Leave balance mismatch please check,HR,High,Medium,0
+Payroll not processed for employees needs investigation,HR,Low,Low,0
+Application performance degradation as soon as possible,IT,High,Medium,0
+Leave balance mismatch needs investigation,HR,Low,Medium,1
+Attendance system delay needs investigation,HR,Medium,Medium,1
+Application performance degradation needs investigation,IT,High,Medium,1
+Leave balance mismatch needs investigation,HR,High,Medium,1
+Password reset request needs investigation,IT,Low,Low,0
+Laptop not starting for single user,IT,Medium,Low,0
+HR policy clarification please check,HR,Low,Low,0
+Leave balance mismatch needs investigation,HR,High,Medium,0
+Invoice approval pending,Finance,High,Medium,0
+Software installation request,IT,Medium,Low,0
+Attendance system delay as soon as possible,HR,High,Medium,1
+Password reset request,IT,Low,Low,0
+Expense reimbursement delayed please check,Finance,Low,Medium,1
+Intermittent network connectivity issues please check,IT,High,Medium,0
+Software installation request please check,IT,Low,Medium,1
+Software installation request,IT,Medium,Low,0
+Expense reimbursement delayed,Finance,Low,Medium,0
+Network outage impacting multiple teams,IT,Low,Medium,1
+Leave balance mismatch user reported issue,HR,High,Medium,0
+Intermittent network connectivity issues,IT,Low,Medium,1
+Leave balance mismatch as soon as possible,HR,High,High,1
+Budget report access request needs investigation,Finance,Low,Low,0
+Password reset request,IT,Low,Low,0
+Invoice approval pending user reported issue,Finance,Low,Medium,0
+Budget report access request needs investigation,Finance,Low,Low,0
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Password reset request,IT,Low,Low,0
+Email server down for entire organization user reported issue,IT,Low,Low,0
+Payroll not processed for employees,HR,High,Medium,1
+Invoice approval pending as soon as possible,Finance,Low,Medium,0
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Leave balance mismatch as soon as possible,HR,High,High,1
+Expense reimbursement delayed as soon as possible,Finance,Low,Medium,1
+Password reset request as soon as possible,IT,High,High,1
+Attendance system delay,HR,High,Medium,1
+Employee ID generation request user reported issue,HR,Low,Low,0
+Finance data clarification,Finance,Medium,Low,0
+Intermittent network connectivity issues,IT,Low,Medium,0
+Leave balance mismatch user reported issue,HR,High,Medium,0
+Finance data clarification as soon as possible,Finance,Low,Low,0
+GST calculation incorrect for filings as soon as possible,Finance,High,High,1
+Employee ID generation request user reported issue,HR,High,High,1
+Attendance system delay please check,HR,High,High,1
+Invoice approval pending as soon as possible,Finance,Medium,Medium,1
+Network outage impacting multiple teams as soon as possible,IT,High,High,1
+Application performance degradation,IT,High,Medium,0
+Budget report access request,Finance,Medium,Low,0
+Leave balance mismatch,HR,Low,Medium,1
+Leave balance mismatch,HR,High,Medium,1
+Expense reimbursement delayed please check,Finance,Medium,Medium,0
+Employee ID generation request please check,HR,Low,Low,0
+Budget report access request needs investigation,Finance,Low,Low,0
+Leave balance mismatch please check,HR,Medium,Medium,1
+Intermittent network connectivity issues,IT,High,Medium,0
+Laptop not starting for single user,IT,Low,Low,0
+Laptop not starting for single user,IT,Medium,Medium,1
+Employee ID generation request needs investigation,HR,Low,Low,0
+Payroll not processed for employees,HR,High,High,1
+SAP production system not accessible,IT,High,High,1
+Software installation request user reported issue,IT,Low,Low,0
+VPN not working for multiple users user reported issue,IT,High,High,1
+Leave balance mismatch,HR,High,Medium,1
+HR policy clarification,HR,High,Medium,1
+Expense reimbursement delayed please check,Finance,Low,Low,0
+Vendor payment failed for multiple invoices needs investigation,Finance,Medium,Medium,1
+Offer letter errors for multiple candidates,HR,Medium,Low,0
+VPN not working for multiple users please check,IT,Low,Medium,0
+Network outage impacting multiple teams,IT,Low,Low,0
+Vendor payment failed for multiple invoices needs investigation,Finance,Medium,Medium,0
+Offer letter errors for multiple candidates user reported issue,HR,High,High,1
+VPN not working for multiple users needs investigation,IT,Low,Medium,0
+HR policy clarification as soon as possible,HR,Medium,Low,0
+Employee ID generation request,HR,Low,Low,0
+Laptop not starting for single user,IT,Low,Low,0
+VPN not working for multiple users please check,IT,Medium,Medium,0
+Invoice approval pending needs investigation,Finance,Medium,Medium,1
+Password reset request,IT,Medium,Low,0
+Offer letter errors for multiple candidates as soon as possible,HR,High,High,1
+Password reset request,IT,Medium,Low,0
+Software installation request,IT,Low,Low,0
+Offer letter errors for multiple candidates please check,HR,High,High,1
+Laptop not starting for single user as soon as possible,IT,Low,Low,0
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+HR policy clarification,HR,Medium,Low,0
+Offer letter errors for multiple candidates needs investigation,HR,Medium,Low,0
+Attendance system delay as soon as possible,HR,Medium,Medium,0
+VPN not working for multiple users,IT,Medium,Medium,0
+Expense reimbursement delayed as soon as possible,Finance,Medium,Medium,1
+Intermittent network connectivity issues needs investigation,IT,High,Medium,0
+VPN not working for multiple users needs investigation,IT,Medium,Medium,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Leave balance mismatch,HR,Medium,Medium,0
+VPN not working for multiple users as soon as possible,IT,High,Medium,1
+GST calculation incorrect for filings as soon as possible,Finance,Medium,Medium,0
+Attendance system delay please check,HR,High,Medium,0
+Application performance degradation,IT,Low,Medium,0
+Finance data clarification needs investigation,Finance,Medium,Low,0
+Laptop not starting for single user user reported issue,IT,Medium,Low,0
+Intermittent network connectivity issues user reported issue,IT,High,Medium,1
+HR policy clarification as soon as possible,HR,Medium,Low,0
+SAP production system not accessible please check,IT,Low,Low,0
+Intermittent network connectivity issues,IT,Low,Medium,0
+Email server down for entire organization,IT,High,High,1
+Leave balance mismatch user reported issue,HR,Low,Medium,1
+Network outage impacting multiple teams,IT,High,High,1
+Network outage impacting multiple teams,IT,High,High,1
+GST calculation incorrect for filings as soon as possible,Finance,High,High,1
+Invoice approval pending please check,Finance,Medium,Medium,1
+Finance data clarification needs investigation,Finance,Low,Low,0
+Leave balance mismatch please check,HR,High,Medium,0
+Laptop not starting for single user user reported issue,IT,Medium,Low,0
+Attendance system delay user reported issue,HR,Medium,Medium,1
+Payroll not processed for employees needs investigation,HR,High,High,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+SAP production system not accessible needs investigation,IT,Medium,Medium,0
+Leave balance mismatch please check,HR,Low,Low,0
+Finance data clarification,Finance,Medium,Low,0
+Invoice approval pending needs investigation,Finance,Low,Medium,0
+Payroll not processed for employees,HR,High,High,1
+Expense reimbursement delayed needs investigation,Finance,High,Medium,1
+Employee ID generation request please check,HR,Medium,Low,0
+Finance data clarification as soon as possible,Finance,Low,Low,0
+Payroll not processed for employees,HR,Medium,Low,0
+Email server down for entire organization as soon as possible,IT,High,High,1
+VPN not working for multiple users user reported issue,IT,Low,Medium,1
+Invoice approval pending,Finance,Medium,Medium,0
+Invoice approval pending,Finance,Medium,Medium,1
+VPN not working for multiple users,IT,Low,Medium,1
+Password reset request,IT,Medium,Low,0
+Laptop not starting for single user please check,IT,Medium,Low,0
+Leave balance mismatch needs investigation,HR,Low,Medium,1
+Finance data clarification please check,Finance,High,Medium,1
+Finance data clarification needs investigation,Finance,Medium,Low,0
+HR policy clarification as soon as possible,HR,Medium,Low,0
+HR policy clarification needs investigation,HR,Low,Low,0
+Application performance degradation please check,IT,High,Medium,1
+Invoice approval pending needs investigation,Finance,Medium,Medium,1
+Expense reimbursement delayed please check,Finance,Medium,Medium,1
+HR policy clarification user reported issue,HR,Low,Low,0
+Offer letter errors for multiple candidates as soon as possible,HR,High,Medium,0
+Invoice approval pending please check,Finance,Medium,Medium,0
+GST calculation incorrect for filings as soon as possible,Finance,High,Medium,0
+Laptop not starting for single user as soon as possible,IT,Low,Low,0
+Payroll not processed for employees,HR,High,High,1
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Leave balance mismatch please check,HR,Low,Medium,1
+GST calculation incorrect for filings user reported issue,Finance,High,High,1
+Offer letter errors for multiple candidates as soon as possible,HR,Low,Low,0
+Budget report access request,Finance,Low,Low,0
+Employee ID generation request user reported issue,HR,Low,Low,0
+Attendance system delay please check,HR,High,Medium,1
+GST calculation incorrect for filings user reported issue,Finance,High,High,1
+Budget report access request,Finance,Medium,Low,0
+Expense reimbursement delayed needs investigation,Finance,High,Medium,0
+Vendor payment failed for multiple invoices,Finance,Medium,Medium,0
+HR policy clarification user reported issue,HR,Low,Low,0
+Attendance system delay as soon as possible,HR,Medium,Medium,0
+Payroll not processed for employees needs investigation,HR,High,High,1
+Invoice approval pending as soon as possible,Finance,Low,Low,0
+SAP production system not accessible as soon as possible,IT,Low,Low,0
+GST calculation incorrect for filings user reported issue,Finance,High,Medium,1
+Application performance degradation needs investigation,IT,Low,Low,0
+Laptop not starting for single user needs investigation,IT,Medium,Low,0
+Intermittent network connectivity issues needs investigation,IT,High,High,1
+Offer letter errors for multiple candidates needs investigation,HR,High,High,1
+Software installation request user reported issue,IT,Medium,Low,0
+Software installation request as soon as possible,IT,Medium,Low,0
+Application performance degradation,IT,Medium,Low,0
+Payroll not processed for employees please check,HR,High,High,1
+HR policy clarification,HR,High,Medium,0
+Invoice approval pending,Finance,Low,Low,0
+Expense reimbursement delayed needs investigation,Finance,Medium,Medium,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Software installation request needs investigation,IT,Medium,Low,0
+Budget report access request as soon as possible,Finance,Medium,Low,0
+Attendance system delay user reported issue,HR,Low,Medium,1
+GST calculation incorrect for filings please check,Finance,High,High,1
+Finance data clarification,Finance,High,High,1
+Expense reimbursement delayed needs investigation,Finance,Low,Low,0
+Intermittent network connectivity issues please check,IT,Medium,Medium,0
+Laptop not starting for single user as soon as possible,IT,Low,Low,0
+VPN not working for multiple users please check,IT,Medium,Medium,1
+Application performance degradation user reported issue,IT,High,Medium,0
+Leave balance mismatch please check,HR,Medium,Low,0
+Intermittent network connectivity issues please check,IT,High,Medium,0
+SAP production system not accessible needs investigation,IT,High,High,1
+Attendance system delay,HR,Low,Medium,0
+Password reset request,IT,Medium,Low,0
+Laptop not starting for single user,IT,Low,Low,0
+VPN not working for multiple users user reported issue,IT,Medium,Medium,1
+Finance data clarification,Finance,Medium,Low,0
+Leave balance mismatch,HR,High,Medium,1
+Attendance system delay,HR,Low,Medium,0
+Payroll not processed for employees please check,HR,High,High,1
+Application performance degradation as soon as possible,IT,Medium,Medium,1
+VPN not working for multiple users user reported issue,IT,Low,Medium,1
+Password reset request user reported issue,IT,Low,Low,0
+Vendor payment failed for multiple invoices user reported issue,Finance,High,High,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Finance data clarification needs investigation,Finance,Medium,Low,0
+Vendor payment failed for multiple invoices,Finance,Low,Medium,0
+Password reset request,IT,Low,Low,0
+Laptop not starting for single user needs investigation,IT,High,High,1
+HR policy clarification user reported issue,HR,Low,Low,0
+Invoice approval pending user reported issue,Finance,High,Medium,0
+Employee ID generation request,HR,Medium,Low,0
+Password reset request please check,IT,Low,Low,0
+Application performance degradation,IT,High,Medium,0
+VPN not working for multiple users,IT,Low,Medium,1
+Invoice approval pending,Finance,Low,Medium,1
+Expense reimbursement delayed user reported issue,Finance,Low,Medium,0
+Attendance system delay user reported issue,HR,Low,Medium,1
+Expense reimbursement delayed as soon as possible,Finance,Low,Low,0
+Attendance system delay please check,HR,Medium,Medium,0
+HR policy clarification user reported issue,HR,Low,Low,0
+Attendance system delay user reported issue,HR,High,Medium,0
+Network outage impacting multiple teams,IT,High,High,1
+Attendance system delay please check,HR,High,Medium,0
+Leave balance mismatch,HR,Low,Medium,0
+Budget report access request,Finance,High,High,1
+Invoice approval pending user reported issue,Finance,High,High,1
+Payroll not processed for employees please check,HR,High,High,1
+Software installation request,IT,Medium,Low,0
+Budget report access request as soon as possible,Finance,Low,Low,0
+Password reset request as soon as possible,IT,High,Medium,1
+VPN not working for multiple users as soon as possible,IT,High,Medium,1
+Budget report access request,Finance,Medium,Low,0
+Application performance degradation,IT,Medium,Medium,1
+Offer letter errors for multiple candidates,HR,Medium,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Budget report access request needs investigation,Finance,Low,Low,0
+Employee ID generation request,HR,Low,Low,0
+Application performance degradation please check,IT,Medium,Medium,1
+Intermittent network connectivity issues as soon as possible,IT,Medium,Medium,0
+Leave balance mismatch user reported issue,HR,Medium,Medium,1
+SAP production system not accessible user reported issue,IT,Medium,Medium,1
+Budget report access request as soon as possible,Finance,Medium,Low,0
+Leave balance mismatch user reported issue,HR,Low,Medium,0
+Employee ID generation request please check,HR,Low,Low,0
+Expense reimbursement delayed,Finance,High,Medium,1
+Invoice approval pending as soon as possible,Finance,Medium,Low,0
+VPN not working for multiple users needs investigation,IT,High,Medium,0
+Finance data clarification,Finance,Medium,Low,0
+Laptop not starting for single user,IT,Low,Low,0
+Expense reimbursement delayed,Finance,High,Medium,1
+Software installation request please check,IT,Low,Low,0
+VPN not working for multiple users please check,IT,Low,Medium,1
+Leave balance mismatch,HR,High,High,1
+Budget report access request user reported issue,Finance,Medium,Low,0
+Software installation request,IT,Low,Low,0
+Budget report access request user reported issue,Finance,High,High,1
+Intermittent network connectivity issues,IT,High,Medium,0
+HR policy clarification user reported issue,HR,Medium,Low,0
+Attendance system delay,HR,Low,Medium,0
+HR policy clarification,HR,High,Medium,0
+SAP production system not accessible as soon as possible,IT,Low,Low,0
+Invoice approval pending needs investigation,Finance,Medium,Medium,1
+Finance data clarification please check,Finance,Medium,Medium,1
+Finance data clarification as soon as possible,Finance,Low,Medium,0
+Attendance system delay,HR,Medium,Medium,0
+Finance data clarification as soon as possible,Finance,Medium,Low,0
+Offer letter errors for multiple candidates,HR,High,Medium,0
+Leave balance mismatch needs investigation,HR,High,Medium,1
+HR policy clarification user reported issue,HR,Low,Low,0
+Software installation request,IT,Low,Low,0
+Vendor payment failed for multiple invoices as soon as possible,Finance,Low,Low,0
+VPN not working for multiple users please check,IT,High,Medium,0
+Offer letter errors for multiple candidates,HR,High,High,1
+Intermittent network connectivity issues,IT,High,Medium,0
+GST calculation incorrect for filings please check,Finance,High,High,1
+Password reset request user reported issue,IT,Low,Low,0
+Application performance degradation,IT,Low,Medium,0
+Laptop not starting for single user,IT,Low,Low,0
+Software installation request please check,IT,Low,Low,0
+Payroll not processed for employees,HR,High,High,1
+Invoice approval pending user reported issue,Finance,Medium,Low,0
+SAP production system not accessible please check,IT,High,High,1
+Budget report access request as soon as possible,Finance,Medium,Low,0
+Application performance degradation,IT,Low,Medium,1
+Network outage impacting multiple teams as soon as possible,IT,High,High,1
+SAP production system not accessible,IT,Medium,Low,0
+Employee ID generation request user reported issue,HR,Medium,Low,0
+VPN not working for multiple users,IT,Low,Medium,0
+Software installation request as soon as possible,IT,Medium,Low,0
+Leave balance mismatch as soon as possible,HR,Low,Medium,0
+Password reset request please check,IT,Medium,Low,0
+Network outage impacting multiple teams needs investigation,IT,High,High,1
+Employee ID generation request please check,HR,Low,Low,0
+Finance data clarification as soon as possible,Finance,Medium,Medium,1
+GST calculation incorrect for filings please check,Finance,Medium,Medium,0
+Application performance degradation needs investigation,IT,Medium,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Vendor payment failed for multiple invoices,Finance,Low,Low,0
+Leave balance mismatch user reported issue,HR,High,Medium,1
+GST calculation incorrect for filings please check,Finance,High,High,1
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Invoice approval pending please check,Finance,Medium,Medium,0
+Payroll not processed for employees,HR,Low,Low,0
+GST calculation incorrect for filings as soon as possible,Finance,Low,Medium,1
+HR policy clarification needs investigation,HR,Medium,Low,0
+Attendance system delay,HR,Low,Medium,1
+Payroll not processed for employees as soon as possible,HR,High,High,1
+Offer letter errors for multiple candidates user reported issue,HR,High,High,1
+Invoice approval pending,Finance,High,Medium,0
+Laptop not starting for single user,IT,Medium,Low,0
+HR policy clarification please check,HR,Medium,Low,0
+Leave balance mismatch needs investigation,HR,High,Medium,0
+Attendance system delay as soon as possible,HR,Low,Medium,1
+Software installation request as soon as possible,IT,Medium,Low,0
+Software installation request,IT,Medium,Low,0
+Offer letter errors for multiple candidates,HR,Medium,Low,0
+Employee ID generation request please check,HR,Medium,Low,0
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Payroll not processed for employees,HR,Low,Medium,1
+Intermittent network connectivity issues,IT,High,Medium,1
+GST calculation incorrect for filings please check,Finance,High,High,1
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+Offer letter errors for multiple candidates as soon as possible,HR,Low,Medium,0
+Invoice approval pending user reported issue,Finance,Medium,Medium,1
+Offer letter errors for multiple candidates as soon as possible,HR,Medium,Medium,0
+GST calculation incorrect for filings,Finance,Low,Low,0
+Invoice approval pending,Finance,Low,Medium,1
+Invoice approval pending user reported issue,Finance,Low,Medium,0
+Offer letter errors for multiple candidates please check,HR,High,High,1
+Network outage impacting multiple teams,IT,High,High,1
+Intermittent network connectivity issues user reported issue,IT,Medium,Medium,0
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+Attendance system delay,HR,High,Medium,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Invoice approval pending as soon as possible,Finance,Medium,Medium,0
+VPN not working for multiple users please check,IT,Medium,Medium,0
+Software installation request needs investigation,IT,Low,Low,0
+Laptop not starting for single user,IT,Medium,Low,0
+Employee ID generation request,HR,Low,Low,0
+Leave balance mismatch needs investigation,HR,High,Medium,0
+Budget report access request user reported issue,Finance,Low,Low,0
+Employee ID generation request please check,HR,Low,Low,0
+Finance data clarification needs investigation,Finance,Medium,Medium,1
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Invoice approval pending as soon as possible,Finance,Low,Medium,1
+Budget report access request please check,Finance,Medium,Low,0
+Invoice approval pending please check,Finance,High,Medium,1
+Finance data clarification as soon as possible,Finance,Low,Medium,1
+Finance data clarification needs investigation,Finance,Medium,Low,0
+Expense reimbursement delayed needs investigation,Finance,Medium,Medium,1
+Finance data clarification needs investigation,Finance,Low,Low,0
+Network outage impacting multiple teams please check,IT,High,High,1
+Attendance system delay needs investigation,HR,Low,Medium,1
+HR policy clarification,HR,Medium,Low,0
+Leave balance mismatch user reported issue,HR,Low,Medium,1
+Finance data clarification,Finance,Low,Medium,1
+Intermittent network connectivity issues please check,IT,Low,Medium,0
+Leave balance mismatch user reported issue,HR,Low,Medium,1
+VPN not working for multiple users,IT,High,Medium,0
+Invoice approval pending,Finance,Low,Medium,0
+Leave balance mismatch please check,HR,Low,Low,0
+Software installation request,IT,Medium,Low,0
+Attendance system delay user reported issue,HR,Medium,Medium,1
+Software installation request,IT,Low,Low,0
+Attendance system delay as soon as possible,HR,Medium,Medium,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Password reset request,IT,Low,Low,0
+Leave balance mismatch needs investigation,HR,Medium,Medium,1
+Attendance system delay user reported issue,HR,Low,Low,0
+Finance data clarification please check,Finance,Medium,Medium,0
+Offer letter errors for multiple candidates user reported issue,HR,High,High,1
+Invoice approval pending,Finance,High,High,1
+HR policy clarification,HR,Low,Low,0
+Budget report access request user reported issue,Finance,Medium,Low,0
+SAP production system not accessible,IT,High,High,1
+Expense reimbursement delayed please check,Finance,Low,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Vendor payment failed for multiple invoices,Finance,Low,Medium,0
+Intermittent network connectivity issues,IT,Low,Medium,1
+Finance data clarification,Finance,Low,Low,0
+Network outage impacting multiple teams needs investigation,IT,Medium,Low,0
+Leave balance mismatch as soon as possible,HR,Medium,Medium,1
+Leave balance mismatch as soon as possible,HR,Medium,Medium,1
+Network outage impacting multiple teams,IT,Low,Medium,0
+Leave balance mismatch,HR,Medium,Medium,0
+Budget report access request needs investigation,Finance,Medium,Low,0
+Finance data clarification,Finance,High,Medium,0
+Invoice approval pending as soon as possible,Finance,High,High,1
+Laptop not starting for single user user reported issue,IT,High,High,1
+Finance data clarification user reported issue,Finance,Medium,Low,0
+Invoice approval pending,Finance,High,Medium,0
+HR policy clarification please check,HR,Medium,Low,0
+Email server down for entire organization as soon as possible,IT,Medium,Medium,1
+Budget report access request,Finance,Medium,Low,0
+Attendance system delay,HR,Medium,Medium,1
+Employee ID generation request please check,HR,Medium,Low,0
+Leave balance mismatch,HR,Medium,Medium,1
+Payroll not processed for employees as soon as possible,HR,Low,Low,0
+Budget report access request as soon as possible,Finance,High,High,1
+Intermittent network connectivity issues please check,IT,High,Medium,1
+Password reset request as soon as possible,IT,Low,Low,0
+Laptop not starting for single user,IT,Low,Low,0
+Software installation request needs investigation,IT,Low,Low,0
+Password reset request as soon as possible,IT,Low,Medium,0
+HR policy clarification,HR,Medium,Low,0
+HR policy clarification please check,HR,Medium,Low,0
+Network outage impacting multiple teams needs investigation,IT,High,High,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Budget report access request user reported issue,Finance,Medium,Low,0
+Budget report access request please check,Finance,Medium,Low,0
+HR policy clarification,HR,Medium,Low,0
+Attendance system delay as soon as possible,HR,Low,Medium,0
+Attendance system delay please check,HR,High,Medium,1
+Intermittent network connectivity issues as soon as possible,IT,Medium,Medium,0
+GST calculation incorrect for filings please check,Finance,High,High,1
+Attendance system delay needs investigation,HR,Low,Medium,0
+Leave balance mismatch,HR,High,High,1
+Attendance system delay needs investigation,HR,High,Medium,0
+Leave balance mismatch please check,HR,Low,Medium,0
+Expense reimbursement delayed needs investigation,Finance,High,Medium,1
+Employee ID generation request needs investigation,HR,Medium,Low,0
+Leave balance mismatch,HR,Low,Medium,0
+Vendor payment failed for multiple invoices user reported issue,Finance,High,Medium,1
+Leave balance mismatch please check,HR,Low,Medium,1
+Attendance system delay user reported issue,HR,High,Medium,1
+Expense reimbursement delayed user reported issue,Finance,High,Medium,0
+Vendor payment failed for multiple invoices user reported issue,Finance,High,High,1
+VPN not working for multiple users please check,IT,Medium,Medium,0
+Finance data clarification user reported issue,Finance,Low,Low,0
+VPN not working for multiple users,IT,Low,Medium,0
+Budget report access request please check,Finance,Medium,Low,0
+Attendance system delay user reported issue,HR,Medium,Medium,1
+Payroll not processed for employees as soon as possible,HR,High,High,1
+HR policy clarification needs investigation,HR,Low,Low,0
+HR policy clarification,HR,Low,Low,0
+VPN not working for multiple users,IT,High,Medium,0
+Invoice approval pending as soon as possible,Finance,Low,Medium,0
+SAP production system not accessible,IT,High,High,1
+Finance data clarification as soon as possible,Finance,Low,Low,0
+SAP production system not accessible user reported issue,IT,High,High,1
+Invoice approval pending,Finance,High,Medium,1
+Invoice approval pending please check,Finance,High,Medium,1
+Leave balance mismatch as soon as possible,HR,Medium,Medium,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Expense reimbursement delayed user reported issue,Finance,Medium,Low,0
+Invoice approval pending needs investigation,Finance,Low,Medium,0
+Software installation request as soon as possible,IT,Low,Low,0
+Finance data clarification user reported issue,Finance,Low,Low,0
+VPN not working for multiple users as soon as possible,IT,Low,Medium,0
+Expense reimbursement delayed as soon as possible,Finance,Medium,Medium,0
+HR policy clarification user reported issue,HR,Medium,Low,0
+Invoice approval pending needs investigation,Finance,High,High,1
+Application performance degradation as soon as possible,IT,Low,Medium,0
+Email server down for entire organization,IT,Medium,Medium,0
+Password reset request as soon as possible,IT,Low,Low,0
+Payroll not processed for employees needs investigation,HR,High,Medium,1
+VPN not working for multiple users user reported issue,IT,Medium,Medium,1
+Email server down for entire organization needs investigation,IT,High,High,1
+Invoice approval pending user reported issue,Finance,High,Medium,0
+Laptop not starting for single user,IT,Medium,Low,0
+Vendor payment failed for multiple invoices as soon as possible,Finance,High,High,1
+VPN not working for multiple users as soon as possible,IT,High,Medium,0
+Expense reimbursement delayed user reported issue,Finance,Medium,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Leave balance mismatch needs investigation,HR,Low,Medium,0
+Laptop not starting for single user as soon as possible,IT,Medium,Low,0
+HR policy clarification needs investigation,HR,Low,Low,0
+VPN not working for multiple users needs investigation,IT,High,Medium,1
+GST calculation incorrect for filings please check,Finance,Low,Low,0
+GST calculation incorrect for filings as soon as possible,Finance,High,High,1
+Intermittent network connectivity issues,IT,Medium,Medium,0
+Payroll not processed for employees please check,HR,High,High,1
+Employee ID generation request user reported issue,HR,Medium,Low,0
+Leave balance mismatch user reported issue,HR,High,Medium,0
+Employee ID generation request,HR,Low,Low,0
+GST calculation incorrect for filings needs investigation,Finance,High,High,1
+Attendance system delay needs investigation,HR,Low,Medium,0
+Leave balance mismatch please check,HR,Low,Low,0
+Application performance degradation needs investigation,IT,High,Medium,0
+Software installation request needs investigation,IT,Medium,Low,0
+Offer letter errors for multiple candidates,HR,Low,Low,0
+Employee ID generation request needs investigation,HR,Low,Low,0
+Expense reimbursement delayed,Finance,Medium,Low,0
+Software installation request as soon as possible,IT,Medium,Low,0
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Finance data clarification please check,Finance,Low,Low,0
+Software installation request please check,IT,Low,Low,0
+HR policy clarification,HR,Medium,Medium,0
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Employee ID generation request,HR,Low,Low,0
+Software installation request needs investigation,IT,Low,Low,0
+Intermittent network connectivity issues user reported issue,IT,Low,Low,0
+Network outage impacting multiple teams as soon as possible,IT,Low,Low,0
+Expense reimbursement delayed needs investigation,Finance,High,Medium,1
+Password reset request needs investigation,IT,Low,Medium,1
+Laptop not starting for single user user reported issue,IT,Low,Low,0
+Employee ID generation request needs investigation,HR,High,Medium,1
+Application performance degradation as soon as possible,IT,High,Medium,0
+Intermittent network connectivity issues,IT,Low,Medium,0
+GST calculation incorrect for filings as soon as possible,Finance,High,High,1
+Attendance system delay please check,HR,High,Medium,0
+Application performance degradation as soon as possible,IT,High,Medium,0
+Application performance degradation,IT,Medium,Medium,1
+Invoice approval pending,Finance,Low,Medium,0
+HR policy clarification user reported issue,HR,High,Medium,0
+Application performance degradation please check,IT,Low,Medium,1
+Payroll not processed for employees needs investigation,HR,Medium,Low,0
+Budget report access request,Finance,Low,Low,0
+Invoice approval pending user reported issue,Finance,High,Medium,1
+Attendance system delay please check,HR,High,Medium,0
+Finance data clarification as soon as possible,Finance,Medium,Low,0
+Leave balance mismatch,HR,High,Medium,0
+Invoice approval pending,Finance,High,Medium,0
+Invoice approval pending please check,Finance,High,Medium,1
+SAP production system not accessible user reported issue,IT,High,High,1
+Email server down for entire organization needs investigation,IT,High,Medium,0
+Attendance system delay user reported issue,HR,Medium,Medium,0
+Email server down for entire organization as soon as possible,IT,High,High,1
+Password reset request,IT,Low,Low,0
+Invoice approval pending,Finance,Low,Medium,1
+Payroll not processed for employees as soon as possible,HR,High,High,1
+Employee ID generation request please check,HR,Low,Low,0
+Budget report access request please check,Finance,Low,Low,0
+Finance data clarification user reported issue,Finance,Low,Low,0
+Attendance system delay as soon as possible,HR,Low,Medium,0
+Software installation request please check,IT,Medium,Low,0
+Network outage impacting multiple teams needs investigation,IT,High,High,1
+Intermittent network connectivity issues,IT,Low,Medium,1
+Finance data clarification,Finance,Medium,Medium,0
+Payroll not processed for employees as soon as possible,HR,Low,Medium,0
+Invoice approval pending user reported issue,Finance,High,Medium,0
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Finance data clarification needs investigation,Finance,Low,Low,0
+Employee ID generation request please check,HR,Medium,Low,0
+Employee ID generation request,HR,Medium,Low,0
+Budget report access request please check,Finance,Medium,Low,0
+Application performance degradation,IT,Medium,Medium,1
+Leave balance mismatch,HR,High,Medium,1
+Budget report access request,Finance,Medium,Low,0
+Application performance degradation needs investigation,IT,High,Medium,1
+VPN not working for multiple users,IT,High,Medium,0
+SAP production system not accessible,IT,High,High,1
+Email server down for entire organization as soon as possible,IT,High,High,1
+Software installation request needs investigation,IT,Medium,Low,0
+Budget report access request as soon as possible,Finance,Low,Low,0
+Finance data clarification as soon as possible,Finance,Medium,Low,0
+Leave balance mismatch needs investigation,HR,High,Medium,1
+Invoice approval pending please check,Finance,Low,Medium,0
+Expense reimbursement delayed,Finance,Low,Low,0
+Leave balance mismatch needs investigation,HR,Low,Medium,1
+Attendance system delay user reported issue,HR,Medium,Medium,0
+HR policy clarification needs investigation,HR,Low,Low,0
+SAP production system not accessible user reported issue,IT,High,High,1
+Attendance system delay user reported issue,HR,High,Medium,0
+Invoice approval pending,Finance,Medium,Medium,0
+Network outage impacting multiple teams,IT,High,High,1
+Laptop not starting for single user needs investigation,IT,Low,Low,0
+Password reset request user reported issue,IT,Medium,Medium,1
+GST calculation incorrect for filings as soon as possible,Finance,High,High,1
+HR policy clarification as soon as possible,HR,Low,Low,0
+VPN not working for multiple users please check,IT,Low,Medium,1
+Software installation request as soon as possible,IT,High,High,1
+Expense reimbursement delayed needs investigation,Finance,Low,Low,0
+Invoice approval pending as soon as possible,Finance,Low,Low,0
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Leave balance mismatch,HR,Medium,Medium,0
+Attendance system delay needs investigation,HR,Medium,Medium,0
+Leave balance mismatch needs investigation,HR,Medium,Medium,0
+Finance data clarification needs investigation,Finance,Medium,Low,0
+Offer letter errors for multiple candidates user reported issue,HR,High,High,1
+Attendance system delay,HR,High,High,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+GST calculation incorrect for filings please check,Finance,Low,Low,0
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+HR policy clarification please check,HR,Low,Low,0
+Application performance degradation,IT,Medium,Medium,1
+Offer letter errors for multiple candidates needs investigation,HR,High,High,1
+Offer letter errors for multiple candidates,HR,High,Medium,0
+Budget report access request please check,Finance,Low,Low,0
+Leave balance mismatch,HR,Medium,Medium,0
+Laptop not starting for single user,IT,High,High,1
+Offer letter errors for multiple candidates please check,HR,High,High,1
+Application performance degradation user reported issue,IT,High,Medium,1
+Finance data clarification please check,Finance,Low,Low,0
+HR policy clarification,HR,Medium,Low,0
+Laptop not starting for single user,IT,Low,Low,0
+Finance data clarification user reported issue,Finance,Low,Medium,1
+Invoice approval pending needs investigation,Finance,High,Medium,1
+Software installation request user reported issue,IT,Low,Low,0
+Email server down for entire organization,IT,High,High,1
+VPN not working for multiple users,IT,Low,Low,0
+HR policy clarification needs investigation,HR,Medium,Low,0
+Attendance system delay,HR,Low,Medium,1
+Leave balance mismatch,HR,High,Medium,1
+Budget report access request user reported issue,Finance,Medium,Low,0
+Software installation request,IT,Low,Low,0
+Application performance degradation,IT,Medium,Medium,0
+Offer letter errors for multiple candidates user reported issue,HR,Low,Medium,0
+Software installation request please check,IT,Medium,Low,0
+Finance data clarification as soon as possible,Finance,Low,Low,0
+VPN not working for multiple users please check,IT,Low,Medium,0
+VPN not working for multiple users,IT,High,Medium,1
+Application performance degradation please check,IT,High,Medium,0
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Budget report access request,Finance,Medium,Low,0
+Budget report access request,Finance,Medium,Low,0
+Attendance system delay user reported issue,HR,Low,Medium,1
+Leave balance mismatch,HR,High,High,1
+Attendance system delay please check,HR,Low,Medium,1
+HR policy clarification please check,HR,Medium,Low,0
+Payroll not processed for employees please check,HR,High,High,1
+Attendance system delay please check,HR,Medium,Medium,1
+Finance data clarification,Finance,High,High,1
+Invoice approval pending as soon as possible,Finance,Low,Medium,0
+Password reset request needs investigation,IT,Low,Low,0
+Invoice approval pending,Finance,Low,Medium,1
+Employee ID generation request user reported issue,HR,Medium,Medium,1
+HR policy clarification needs investigation,HR,Medium,Low,0
+Expense reimbursement delayed,Finance,Low,Medium,0
+Offer letter errors for multiple candidates needs investigation,HR,High,High,1
+Email server down for entire organization as soon as possible,IT,High,High,1
+Attendance system delay as soon as possible,HR,High,High,1
+Application performance degradation,IT,Low,Medium,1
+Finance data clarification needs investigation,Finance,Low,Low,0
+Invoice approval pending please check,Finance,High,High,1
+Employee ID generation request,HR,Medium,Low,0
+Email server down for entire organization please check,IT,High,High,1
+Email server down for entire organization as soon as possible,IT,Low,Low,0
+VPN not working for multiple users,IT,High,Medium,1
+Leave balance mismatch,HR,Low,Medium,0
+Employee ID generation request needs investigation,HR,Low,Low,0
+Password reset request please check,IT,Low,Low,0
+Expense reimbursement delayed as soon as possible,Finance,High,Medium,1
+Leave balance mismatch please check,HR,High,Medium,0
+Finance data clarification,Finance,Low,Low,0
+Application performance degradation please check,IT,High,Medium,1
+Leave balance mismatch user reported issue,HR,Medium,Medium,0
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+Leave balance mismatch as soon as possible,HR,Medium,Low,0
+Leave balance mismatch,HR,Low,Medium,1
+Employee ID generation request,HR,Low,Low,0
+Attendance system delay as soon as possible,HR,Low,Medium,1
+Leave balance mismatch please check,HR,High,Medium,1
+Invoice approval pending,Finance,Medium,Medium,1
+Application performance degradation user reported issue,IT,High,Medium,0
+Employee ID generation request,HR,Medium,Low,0
+Software installation request needs investigation,IT,Low,Low,0
+Leave balance mismatch as soon as possible,HR,Medium,Medium,0
+Payroll not processed for employees,HR,High,High,1
+Expense reimbursement delayed user reported issue,Finance,High,Medium,0
+Application performance degradation,IT,Low,Medium,1
+Invoice approval pending needs investigation,Finance,Low,Medium,0
+GST calculation incorrect for filings,Finance,Medium,Low,0
+Password reset request please check,IT,Low,Low,0
+SAP production system not accessible,IT,Medium,Medium,0
+Invoice approval pending as soon as possible,Finance,High,Medium,1
+Budget report access request user reported issue,Finance,Low,Low,0
+Finance data clarification as soon as possible,Finance,Low,Low,0
+Expense reimbursement delayed please check,Finance,Medium,Medium,1
+Application performance degradation needs investigation,IT,Medium,Medium,1
+Employee ID generation request user reported issue,HR,Medium,Low,0
+GST calculation incorrect for filings,Finance,High,High,1
+Leave balance mismatch needs investigation,HR,High,Medium,0
+Invoice approval pending,Finance,High,Medium,0
+HR policy clarification user reported issue,HR,Medium,Low,0
+Intermittent network connectivity issues please check,IT,Medium,Medium,1
+Laptop not starting for single user as soon as possible,IT,Medium,Low,0
+Finance data clarification,Finance,Medium,Low,0
+Attendance system delay please check,HR,High,Medium,1
+GST calculation incorrect for filings,Finance,High,High,1
+Software installation request as soon as possible,IT,High,High,1
+Employee ID generation request,HR,Medium,Low,0
+Expense reimbursement delayed please check,Finance,High,Medium,0
+GST calculation incorrect for filings as soon as possible,Finance,High,Medium,1
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Laptop not starting for single user,IT,Medium,Medium,1
+Finance data clarification user reported issue,Finance,Low,Low,0
+GST calculation incorrect for filings user reported issue,Finance,Medium,Medium,0
+HR policy clarification as soon as possible,HR,Low,Low,0
+Intermittent network connectivity issues needs investigation,IT,Low,Medium,0
+HR policy clarification as soon as possible,HR,Low,Low,0
+Budget report access request needs investigation,Finance,Low,Low,0
+Email server down for entire organization user reported issue,IT,High,High,1
+Intermittent network connectivity issues please check,IT,Low,Low,0
+VPN not working for multiple users as soon as possible,IT,Low,Medium,1
+Intermittent network connectivity issues please check,IT,High,High,1
+Password reset request as soon as possible,IT,Low,Low,0
+GST calculation incorrect for filings,Finance,High,High,1
+HR policy clarification,HR,Medium,Low,0
+VPN not working for multiple users user reported issue,IT,Low,Medium,0
+Employee ID generation request,HR,Low,Medium,0
+GST calculation incorrect for filings,Finance,Low,Medium,1
+Software installation request as soon as possible,IT,High,High,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Laptop not starting for single user user reported issue,IT,Low,Low,0
+Finance data clarification,Finance,Low,Low,0
+Intermittent network connectivity issues,IT,Low,Medium,0
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Laptop not starting for single user as soon as possible,IT,High,Medium,1
+Intermittent network connectivity issues user reported issue,IT,Low,Medium,0
+Attendance system delay please check,HR,High,Medium,1
+Attendance system delay please check,HR,Medium,Medium,0
+Attendance system delay,HR,Low,Medium,0
+Leave balance mismatch,HR,Medium,Medium,1
+Password reset request needs investigation,IT,Medium,Low,0
+VPN not working for multiple users user reported issue,IT,Low,Medium,1
+Attendance system delay as soon as possible,HR,Low,Medium,0
+Leave balance mismatch please check,HR,Low,Medium,0
+Network outage impacting multiple teams,IT,Medium,Medium,0
+Software installation request,IT,Medium,Low,0
+Employee ID generation request as soon as possible,HR,Low,Low,0
+GST calculation incorrect for filings please check,Finance,High,Medium,1
+Attendance system delay needs investigation,HR,Low,Medium,0
+Finance data clarification needs investigation,Finance,Low,Low,0
+Laptop not starting for single user as soon as possible,IT,High,Medium,1
+HR policy clarification as soon as possible,HR,Low,Low,0
+VPN not working for multiple users please check,IT,Low,Medium,1
+HR policy clarification please check,HR,High,High,1
+Password reset request,IT,High,Medium,0
+Leave balance mismatch,HR,Low,Low,0
+Laptop not starting for single user needs investigation,IT,Medium,Low,0
+Leave balance mismatch,HR,Medium,Low,0
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Leave balance mismatch as soon as possible,HR,Medium,Medium,0
+Budget report access request as soon as possible,Finance,High,Medium,0
+Finance data clarification user reported issue,Finance,High,Medium,0
+Payroll not processed for employees,HR,High,High,1
+Email server down for entire organization please check,IT,Medium,Medium,1
+Password reset request please check,IT,Low,Medium,0
+Email server down for entire organization please check,IT,High,High,1
+Finance data clarification please check,Finance,Low,Low,0
+Expense reimbursement delayed needs investigation,Finance,Medium,Medium,1
+Application performance degradation,IT,Medium,Medium,0
+Payroll not processed for employees needs investigation,HR,High,High,1
+VPN not working for multiple users needs investigation,IT,High,Medium,0
+Leave balance mismatch,HR,Medium,Medium,1
+SAP production system not accessible user reported issue,IT,High,High,1
+Attendance system delay please check,HR,High,Medium,1
+Employee ID generation request user reported issue,HR,Medium,Low,0
+VPN not working for multiple users as soon as possible,IT,Low,Medium,0
+VPN not working for multiple users as soon as possible,IT,Medium,Medium,1
+HR policy clarification user reported issue,HR,Low,Low,0
+Finance data clarification please check,Finance,Medium,Low,0
+Attendance system delay,HR,Low,Medium,0
+Software installation request user reported issue,IT,Medium,Low,0
+HR policy clarification,HR,Low,Low,0
+Software installation request as soon as possible,IT,Low,Low,0
+Invoice approval pending please check,Finance,Medium,Medium,0
+Budget report access request,Finance,High,High,1
+Offer letter errors for multiple candidates please check,HR,High,High,1
+Finance data clarification as soon as possible,Finance,Medium,Low,0
+Leave balance mismatch,HR,Low,Medium,1
+Attendance system delay please check,HR,High,Medium,1
+Intermittent network connectivity issues as soon as possible,IT,High,Medium,0
+Expense reimbursement delayed user reported issue,Finance,High,Medium,1
+Expense reimbursement delayed as soon as possible,Finance,High,Medium,1
+Intermittent network connectivity issues needs investigation,IT,Medium,Medium,1
+Budget report access request,Finance,Low,Low,0
+Vendor payment failed for multiple invoices user reported issue,Finance,High,High,1
+Password reset request,IT,Low,Low,0
+Employee ID generation request please check,HR,Medium,Low,0
+Finance data clarification please check,Finance,Low,Low,0
+Budget report access request please check,Finance,Medium,Low,0
+VPN not working for multiple users as soon as possible,IT,Low,Medium,1
+Employee ID generation request,HR,Low,Low,0
+Attendance system delay please check,HR,High,Medium,1
+Expense reimbursement delayed,Finance,High,Medium,0
+Employee ID generation request,HR,Low,Low,0
+Offer letter errors for multiple candidates as soon as possible,HR,High,High,1
+Attendance system delay as soon as possible,HR,High,Medium,1
+Finance data clarification needs investigation,Finance,Low,Low,0
+Offer letter errors for multiple candidates,HR,Low,Medium,0
+Attendance system delay,HR,Medium,Medium,1
+Leave balance mismatch as soon as possible,HR,Low,Medium,0
+Invoice approval pending needs investigation,Finance,Medium,Medium,1
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+Finance data clarification needs investigation,Finance,Medium,Low,0
+Invoice approval pending,Finance,Low,Medium,0
+Budget report access request,Finance,Low,Low,0
+VPN not working for multiple users needs investigation,IT,Low,Medium,1
+Application performance degradation,IT,Medium,Medium,1
+Offer letter errors for multiple candidates user reported issue,HR,Low,Medium,0
+GST calculation incorrect for filings user reported issue,Finance,High,High,1
+Intermittent network connectivity issues as soon as possible,IT,Low,Medium,1
+Password reset request needs investigation,IT,Medium,Low,0
+Application performance degradation,IT,High,Medium,0
+Application performance degradation please check,IT,Low,Medium,1
+Invoice approval pending needs investigation,Finance,High,Medium,0
+Password reset request please check,IT,Medium,Medium,0
+Offer letter errors for multiple candidates as soon as possible,HR,Medium,Low,0
+Vendor payment failed for multiple invoices user reported issue,Finance,High,High,1
+Attendance system delay,HR,Medium,Medium,0
+Invoice approval pending,Finance,Medium,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Laptop not starting for single user,IT,Medium,Low,0
+Network outage impacting multiple teams user reported issue,IT,Medium,Low,0
+SAP production system not accessible as soon as possible,IT,High,High,1
+Expense reimbursement delayed user reported issue,Finance,Low,Medium,0
+Application performance degradation please check,IT,High,High,1
+Leave balance mismatch needs investigation,HR,Low,Medium,1
+Application performance degradation please check,IT,High,Medium,1
+Software installation request needs investigation,IT,Medium,Low,0
+Budget report access request user reported issue,Finance,Medium,Medium,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Password reset request,IT,Medium,Low,0
+Intermittent network connectivity issues please check,IT,Medium,Medium,0
+Attendance system delay,HR,High,Medium,0
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Password reset request,IT,Medium,Low,0
+Employee ID generation request as soon as possible,HR,Low,Low,0
+GST calculation incorrect for filings user reported issue,Finance,High,High,1
+Invoice approval pending user reported issue,Finance,Medium,Medium,1
+Application performance degradation,IT,Medium,Medium,1
+Invoice approval pending user reported issue,Finance,High,Medium,1
+Finance data clarification,Finance,Medium,Low,0
+Finance data clarification,Finance,Medium,Medium,1
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Laptop not starting for single user please check,IT,High,Medium,0
+Expense reimbursement delayed as soon as possible,Finance,Medium,Medium,1
+HR policy clarification please check,HR,Medium,Low,0
+Payroll not processed for employees user reported issue,HR,Medium,Medium,0
+GST calculation incorrect for filings please check,Finance,High,High,1
+Payroll not processed for employees,HR,High,High,1
+GST calculation incorrect for filings,Finance,Low,Medium,1
+Software installation request user reported issue,IT,Low,Medium,0
+Software installation request user reported issue,IT,Low,Low,0
+Vendor payment failed for multiple invoices user reported issue,Finance,Low,Medium,0
+Finance data clarification user reported issue,Finance,Medium,Low,0
+GST calculation incorrect for filings user reported issue,Finance,High,High,1
+Laptop not starting for single user,IT,Low,Low,0
+Employee ID generation request,HR,Medium,Low,0
+Invoice approval pending please check,Finance,Medium,Medium,1
+Employee ID generation request,HR,Medium,Medium,0
+Intermittent network connectivity issues user reported issue,IT,Low,Medium,1
+Invoice approval pending as soon as possible,Finance,High,Medium,1
+Leave balance mismatch please check,HR,Medium,Medium,0
+Password reset request please check,IT,Medium,Low,0
+Invoice approval pending as soon as possible,Finance,Low,Medium,1
+Expense reimbursement delayed needs investigation,Finance,Low,Medium,1
+Payroll not processed for employees,HR,High,High,1
+Employee ID generation request,HR,Low,Low,0
+Employee ID generation request please check,HR,Medium,Low,0
+VPN not working for multiple users as soon as possible,IT,Medium,Medium,1
+Invoice approval pending user reported issue,Finance,Medium,Medium,1
+HR policy clarification as soon as possible,HR,Medium,Low,0
+HR policy clarification user reported issue,HR,Low,Low,0
+Application performance degradation please check,IT,Low,Medium,1
+Invoice approval pending as soon as possible,Finance,Low,Low,0
+Leave balance mismatch user reported issue,HR,Medium,Medium,0
+Laptop not starting for single user needs investigation,IT,Low,Low,0
+Network outage impacting multiple teams needs investigation,IT,High,High,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Employee ID generation request,HR,Medium,Low,0
+VPN not working for multiple users please check,IT,Low,Medium,1
+Expense reimbursement delayed,Finance,High,Medium,0
+Leave balance mismatch please check,HR,High,Medium,0
+GST calculation incorrect for filings,Finance,Low,Medium,0
+GST calculation incorrect for filings as soon as possible,Finance,Medium,Medium,0
+Budget report access request user reported issue,Finance,Medium,Medium,1
+Invoice approval pending,Finance,Medium,Medium,1
+Attendance system delay needs investigation,HR,Medium,Medium,1
+GST calculation incorrect for filings please check,Finance,High,High,1
+SAP production system not accessible as soon as possible,IT,Medium,Medium,1
+Budget report access request needs investigation,Finance,High,Medium,1
+Budget report access request as soon as possible,Finance,Medium,Low,0
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Leave balance mismatch,HR,High,Medium,0
+Offer letter errors for multiple candidates,HR,High,Medium,0
+GST calculation incorrect for filings as soon as possible,Finance,Low,Medium,0
+Budget report access request as soon as possible,Finance,Low,Low,0
+Budget report access request,Finance,Medium,Low,0
+Email server down for entire organization user reported issue,IT,High,Medium,0
+Employee ID generation request,HR,Medium,Low,0
+Invoice approval pending needs investigation,Finance,High,Medium,0
+Budget report access request please check,Finance,Medium,Low,0
+SAP production system not accessible needs investigation,IT,Medium,Medium,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Employee ID generation request,HR,Low,Low,0
+Vendor payment failed for multiple invoices,Finance,High,High,1
+HR policy clarification,HR,Low,Low,0
+HR policy clarification please check,HR,Low,Low,0
+Email server down for entire organization,IT,Medium,Low,0
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Expense reimbursement delayed,Finance,Medium,Medium,0
+Offer letter errors for multiple candidates user reported issue,HR,High,High,1
+Invoice approval pending as soon as possible,Finance,High,Medium,0
+Software installation request please check,IT,Medium,Low,0
+Attendance system delay as soon as possible,HR,High,Medium,0
+SAP production system not accessible,IT,High,High,1
+Vendor payment failed for multiple invoices,Finance,Medium,Low,0
+Finance data clarification needs investigation,Finance,Medium,Low,0
+Expense reimbursement delayed user reported issue,Finance,Medium,Medium,0
+Leave balance mismatch,HR,Low,Medium,1
+HR policy clarification please check,HR,Medium,Low,0
+Application performance degradation needs investigation,IT,Medium,Medium,0
+Application performance degradation needs investigation,IT,High,Medium,0
+Network outage impacting multiple teams as soon as possible,IT,Low,Low,0
+Budget report access request needs investigation,Finance,Low,Low,0
+Finance data clarification,Finance,Medium,Low,0
+VPN not working for multiple users user reported issue,IT,High,Medium,0
+Application performance degradation,IT,Medium,Medium,0
+Offer letter errors for multiple candidates,HR,High,High,1
+Budget report access request user reported issue,Finance,Low,Low,0
+Payroll not processed for employees needs investigation,HR,High,Medium,1
+Leave balance mismatch needs investigation,HR,Low,Medium,1
+Attendance system delay,HR,Medium,Low,0
+VPN not working for multiple users user reported issue,IT,Low,Medium,1
+GST calculation incorrect for filings,Finance,Low,Medium,1
+Leave balance mismatch,HR,Medium,Medium,1
+Employee ID generation request user reported issue,HR,Medium,Medium,1
+Attendance system delay,HR,High,Medium,0
+Password reset request,IT,Medium,Low,0
+Leave balance mismatch,HR,High,Medium,1
+Software installation request user reported issue,IT,Medium,Low,0
+Intermittent network connectivity issues,IT,Medium,Medium,1
+Leave balance mismatch,HR,Medium,Medium,0
+HR policy clarification needs investigation,HR,Medium,Low,0
+Application performance degradation please check,IT,High,Medium,1
+Finance data clarification,Finance,Low,Low,0
+Expense reimbursement delayed as soon as possible,Finance,Low,Medium,0
+Payroll not processed for employees user reported issue,HR,High,High,1
+Password reset request user reported issue,IT,Medium,Low,0
+Budget report access request,Finance,Medium,Low,0
+Budget report access request needs investigation,Finance,High,High,1
+Software installation request as soon as possible,IT,Medium,Low,0
+Intermittent network connectivity issues please check,IT,High,Medium,1
+Expense reimbursement delayed,Finance,High,High,1
+Application performance degradation needs investigation,IT,Medium,Medium,0
+SAP production system not accessible,IT,Medium,Medium,0
+Offer letter errors for multiple candidates needs investigation,HR,Low,Medium,1
+VPN not working for multiple users,IT,Medium,Medium,0
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Payroll not processed for employees needs investigation,HR,High,High,1
+Expense reimbursement delayed as soon as possible,Finance,High,Medium,0
+Laptop not starting for single user user reported issue,IT,High,High,1
+Expense reimbursement delayed user reported issue,Finance,High,Medium,0
+Network outage impacting multiple teams,IT,High,High,1
+Invoice approval pending as soon as possible,Finance,High,High,1
+Offer letter errors for multiple candidates,HR,Low,Medium,0
+Email server down for entire organization as soon as possible,IT,Low,Medium,0
+Leave balance mismatch user reported issue,HR,High,Medium,1
+Expense reimbursement delayed as soon as possible,Finance,High,Medium,1
+Budget report access request user reported issue,Finance,Low,Low,0
+Finance data clarification,Finance,Low,Low,0
+Invoice approval pending,Finance,Medium,Medium,0
+Software installation request as soon as possible,IT,Medium,Low,0
+Attendance system delay please check,HR,Low,Medium,1
+Password reset request needs investigation,IT,Medium,Low,0
+Invoice approval pending please check,Finance,Low,Medium,1
+Intermittent network connectivity issues as soon as possible,IT,Low,Low,0
+GST calculation incorrect for filings,Finance,Low,Medium,0
+Finance data clarification,Finance,Low,Low,0
+Application performance degradation as soon as possible,IT,Low,Medium,1
+Offer letter errors for multiple candidates,HR,Low,Medium,1
+Invoice approval pending,Finance,High,Medium,0
+Finance data clarification as soon as possible,Finance,Medium,Low,0
+Employee ID generation request,HR,Low,Low,0
+Invoice approval pending user reported issue,Finance,High,Medium,0
+Laptop not starting for single user needs investigation,IT,Low,Medium,0
+Expense reimbursement delayed user reported issue,Finance,Medium,Medium,0
+Budget report access request needs investigation,Finance,High,High,1
+Intermittent network connectivity issues needs investigation,IT,Low,Medium,1
+Intermittent network connectivity issues,IT,Low,Medium,0
+Finance data clarification,Finance,Medium,Low,0
+Employee ID generation request user reported issue,HR,Medium,Low,0
+GST calculation incorrect for filings,Finance,High,High,1
+Employee ID generation request user reported issue,HR,Low,Low,0
+Finance data clarification,Finance,Medium,Low,0
+SAP production system not accessible please check,IT,High,High,1
+Intermittent network connectivity issues needs investigation,IT,High,Medium,0
+Budget report access request as soon as possible,Finance,Low,Low,0
+VPN not working for multiple users needs investigation,IT,Medium,Medium,0
+Software installation request please check,IT,Low,Low,0
+Intermittent network connectivity issues please check,IT,High,Medium,0
+Invoice approval pending user reported issue,Finance,High,Medium,0
+Invoice approval pending needs investigation,Finance,Medium,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Expense reimbursement delayed needs investigation,Finance,High,Medium,1
+Offer letter errors for multiple candidates,HR,High,High,1
+Leave balance mismatch as soon as possible,HR,Low,Medium,0
+Leave balance mismatch as soon as possible,HR,Medium,Medium,0
+Application performance degradation,IT,High,Medium,1
+Leave balance mismatch please check,HR,Medium,Low,0
+Attendance system delay,HR,Medium,Medium,1
+Finance data clarification,Finance,Medium,Low,0
+Invoice approval pending needs investigation,Finance,High,Medium,1
+Employee ID generation request,HR,Low,Low,0
+VPN not working for multiple users,IT,Medium,Medium,1
+Finance data clarification needs investigation,Finance,Medium,Low,0
+Network outage impacting multiple teams user reported issue,IT,High,High,1
+GST calculation incorrect for filings as soon as possible,Finance,Low,Low,0
+SAP production system not accessible needs investigation,IT,High,High,1
+Finance data clarification,Finance,Low,Low,0
+Payroll not processed for employees please check,HR,Low,Low,0
+Offer letter errors for multiple candidates user reported issue,HR,Medium,Medium,0
+Software installation request as soon as possible,IT,Medium,Low,0
+Invoice approval pending,Finance,High,Medium,1
+Laptop not starting for single user,IT,Low,Low,0
+Employee ID generation request needs investigation,HR,Medium,Medium,1
+Expense reimbursement delayed user reported issue,Finance,Low,Medium,1
+GST calculation incorrect for filings user reported issue,Finance,High,High,1
+Expense reimbursement delayed,Finance,Low,Medium,1
+Application performance degradation as soon as possible,IT,Low,Medium,1
+Leave balance mismatch needs investigation,HR,High,Medium,0
+Attendance system delay as soon as possible,HR,High,Medium,1
+Password reset request as soon as possible,IT,Low,Medium,0
+Payroll not processed for employees,HR,High,High,1
+Attendance system delay needs investigation,HR,High,Medium,0
+SAP production system not accessible,IT,Low,Low,0
+VPN not working for multiple users needs investigation,IT,High,Medium,1
+Email server down for entire organization please check,IT,Low,Medium,1
+Attendance system delay needs investigation,HR,Medium,Medium,0
+Attendance system delay,HR,Low,Medium,0
+Intermittent network connectivity issues user reported issue,IT,High,High,1
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+Offer letter errors for multiple candidates user reported issue,HR,High,High,1
+Offer letter errors for multiple candidates user reported issue,HR,High,High,1
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Invoice approval pending as soon as possible,Finance,Medium,Medium,1
+Payroll not processed for employees needs investigation,HR,High,High,1
+HR policy clarification,HR,High,Medium,0
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Payroll not processed for employees,HR,High,High,1
+Leave balance mismatch,HR,Medium,Medium,1
+SAP production system not accessible user reported issue,IT,High,High,1
+GST calculation incorrect for filings,Finance,High,Medium,1
+Employee ID generation request needs investigation,HR,Medium,Low,0
+Leave balance mismatch needs investigation,HR,Low,Medium,0
+Offer letter errors for multiple candidates,HR,Medium,Medium,1
+Budget report access request needs investigation,Finance,Low,Low,0
+Offer letter errors for multiple candidates needs investigation,HR,High,High,1
+Payroll not processed for employees please check,HR,High,High,1
+Expense reimbursement delayed please check,Finance,Low,Medium,0
+Intermittent network connectivity issues,IT,Medium,Medium,0
+Email server down for entire organization,IT,High,Medium,1
+Payroll not processed for employees user reported issue,HR,High,High,1
+Budget report access request,Finance,Low,Low,0
+VPN not working for multiple users please check,IT,Medium,Medium,1
+Invoice approval pending user reported issue,Finance,High,Medium,0
+HR policy clarification please check,HR,Medium,Low,0
+Attendance system delay,HR,Low,Medium,0
+Password reset request,IT,Medium,Low,0
+Invoice approval pending user reported issue,Finance,High,Medium,0
+Password reset request as soon as possible,IT,Low,Low,0
+Employee ID generation request,HR,Medium,Low,0
+Employee ID generation request,HR,Medium,Low,0
+GST calculation incorrect for filings please check,Finance,High,High,1
+Attendance system delay needs investigation,HR,Medium,Medium,0
+Intermittent network connectivity issues as soon as possible,IT,Low,Medium,1
+Software installation request user reported issue,IT,High,High,1
+Finance data clarification,Finance,Medium,Low,0
+Vendor payment failed for multiple invoices as soon as possible,Finance,High,High,1
+Invoice approval pending please check,Finance,Medium,Medium,0
+Payroll not processed for employees user reported issue,HR,High,High,1
+SAP production system not accessible as soon as possible,IT,High,High,1
+Budget report access request as soon as possible,Finance,Low,Low,0
+Attendance system delay as soon as possible,HR,Low,Medium,1
+Leave balance mismatch needs investigation,HR,Medium,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Vendor payment failed for multiple invoices,Finance,High,High,1
+Expense reimbursement delayed user reported issue,Finance,High,Medium,1
+Intermittent network connectivity issues please check,IT,Medium,Medium,0
+Employee ID generation request as soon as possible,HR,Low,Medium,1
+Laptop not starting for single user user reported issue,IT,Low,Low,0
+Invoice approval pending needs investigation,Finance,Medium,Medium,1
+Leave balance mismatch,HR,Medium,Medium,1
+Attendance system delay needs investigation,HR,Low,Medium,1
+Finance data clarification please check,Finance,Medium,Low,0
+VPN not working for multiple users,IT,Medium,Medium,1
+Leave balance mismatch,HR,Low,Medium,1
+Expense reimbursement delayed as soon as possible,Finance,Medium,Medium,1
+Expense reimbursement delayed,Finance,Low,Medium,1
+Vendor payment failed for multiple invoices please check,Finance,High,High,1
+Leave balance mismatch please check,HR,Medium,Medium,0
+Intermittent network connectivity issues please check,IT,Medium,Medium,1
+Attendance system delay please check,HR,Low,Medium,1
+Expense reimbursement delayed needs investigation,Finance,Medium,Medium,0
+Password reset request as soon as possible,IT,Medium,Low,0
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Leave balance mismatch,HR,Medium,Medium,1
+Expense reimbursement delayed please check,Finance,Medium,Medium,0
+Expense reimbursement delayed needs investigation,Finance,Low,Medium,0
+Finance data clarification user reported issue,Finance,Medium,Low,0
+Invoice approval pending please check,Finance,Medium,Medium,0
+Attendance system delay as soon as possible,HR,High,Medium,1
+Expense reimbursement delayed please check,Finance,Medium,Medium,0
+Payroll not processed for employees please check,HR,High,High,1
+Invoice approval pending as soon as possible,Finance,High,Medium,1
+Software installation request needs investigation,IT,Medium,Medium,0
+GST calculation incorrect for filings as soon as possible,Finance,Medium,Medium,1
+Password reset request please check,IT,High,High,1
+Payroll not processed for employees please check,HR,High,High,1
+Application performance degradation please check,IT,Medium,Medium,0
+Expense reimbursement delayed as soon as possible,Finance,Medium,Low,0
+HR policy clarification user reported issue,HR,Low,Low,0
+Application performance degradation,IT,High,Medium,1
+Employee ID generation request needs investigation,HR,Low,Low,0
+Invoice approval pending as soon as possible,Finance,High,Medium,1
+Expense reimbursement delayed please check,Finance,Low,Medium,0
+Invoice approval pending,Finance,Low,Medium,0
+Attendance system delay,HR,Low,Medium,0
+Vendor payment failed for multiple invoices please check,Finance,Medium,Low,0
+Email server down for entire organization user reported issue,IT,Medium,Medium,1
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Application performance degradation user reported issue,IT,High,Medium,0
+Application performance degradation,IT,Low,Medium,1
+Budget report access request user reported issue,Finance,Low,Low,0
+Password reset request as soon as possible,IT,Medium,Low,0
+Password reset request,IT,Low,Medium,0
+Budget report access request as soon as possible,Finance,Medium,Low,0
+Application performance degradation as soon as possible,IT,Medium,Medium,1
+Employee ID generation request as soon as possible,HR,Low,Low,0
+Attendance system delay,HR,Low,Medium,0
+SAP production system not accessible as soon as possible,IT,High,High,1
+Application performance degradation needs investigation,IT,Medium,Medium,1
+Email server down for entire organization as soon as possible,IT,High,High,1
+Employee ID generation request,HR,Medium,Low,0
+Invoice approval pending needs investigation,Finance,High,Medium,1
+Intermittent network connectivity issues,IT,Medium,Medium,0
+Attendance system delay as soon as possible,HR,High,Medium,1
+HR policy clarification as soon as possible,HR,Low,Low,0
+Software installation request needs investigation,IT,High,High,1
+Invoice approval pending please check,Finance,Medium,Medium,0
+Network outage impacting multiple teams,IT,High,High,1
+Software installation request,IT,Low,Low,0
+SAP production system not accessible,IT,Low,Low,0
+Expense reimbursement delayed user reported issue,Finance,Medium,Medium,0
+Leave balance mismatch,HR,Medium,Medium,0
+Expense reimbursement delayed user reported issue,Finance,High,Medium,0
+Vendor payment failed for multiple invoices needs investigation,Finance,High,High,1
+Leave balance mismatch please check,HR,Low,Medium,1
+VPN not working for multiple users user reported issue,IT,High,Medium,1
+SAP production system not accessible as soon as possible,IT,Low,Low,0
+Finance data clarification as soon as possible,Finance,Medium,Low,0
+Employee ID generation request needs investigation,HR,Medium,Medium,1
+Laptop not starting for single user,IT,Medium,Low,0
+Application performance degradation user reported issue,IT,Low,Medium,0
+Vendor payment failed for multiple invoices user reported issue,Finance,Low,Low,0
+Attendance system delay,HR,Low,Medium,0
+VPN not working for multiple users needs investigation,IT,Low,Medium,1
+Expense reimbursement delayed as soon as possible,Finance,High,Medium,0
+Attendance system delay needs investigation,HR,Low,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Attendance system delay user reported issue,HR,Medium,Medium,1
+Budget report access request,Finance,Medium,Low,0
+Leave balance mismatch,HR,High,Medium,0
+Employee ID generation request please check,HR,Low,Low,0
+HR policy clarification as soon as possible,HR,Medium,Low,0
+Application performance degradation as soon as possible,IT,Low,Medium,1
+Expense reimbursement delayed,Finance,Medium,Medium,1
+Employee ID generation request needs investigation,HR,Low,Low,0
+Expense reimbursement delayed needs investigation,Finance,Low,Medium,0
+Expense reimbursement delayed needs investigation,Finance,Medium,Medium,1
+Leave balance mismatch needs investigation,HR,Low,Medium,1
+Application performance degradation please check,IT,Medium,Medium,1
+Laptop not starting for single user please check,IT,Low,Low,0
+Attendance system delay needs investigation,HR,Medium,Low,0
+Leave balance mismatch needs investigation,HR,Medium,Medium,1
+Software installation request,IT,Medium,Low,0
+GST calculation incorrect for filings user reported issue,Finance,High,High,1
+Application performance degradation,IT,High,Medium,0
+Intermittent network connectivity issues,IT,High,Medium,1
+HR policy clarification,HR,Medium,Medium,0
+Finance data clarification as soon as possible,Finance,High,High,1
+Software installation request needs investigation,IT,Medium,Low,0
+Leave balance mismatch as soon as possible,HR,Low,Medium,1
+Expense reimbursement delayed,Finance,Low,Medium,1
+Attendance system delay please check,HR,Low,Medium,0
+Invoice approval pending,Finance,Low,Medium,1
+Attendance system delay needs investigation,HR,High,Medium,0
+HR policy clarification user reported issue,HR,Medium,Low,0
+SAP production system not accessible,IT,Medium,Low,0
+Payroll not processed for employees user reported issue,HR,High,High,1
+Leave balance mismatch,HR,Medium,Medium,0
+Finance data clarification,Finance,Medium,Low,0
+Expense reimbursement delayed as soon as possible,Finance,High,High,1
+Budget report access request,Finance,Low,Low,0
+Budget report access request please check,Finance,Medium,Medium,0

@@ -1,0 +1,1 @@
+priority_model = LogisticRegression(max_iter=1000)
